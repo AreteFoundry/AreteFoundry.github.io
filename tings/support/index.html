@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Help with Tings, the habit, task and week planner by Arete Foundry: common fixes, backups, and how to reach us." />
+<title>Tings support · Arete Foundry</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+<style>
+/* Design tokens mirrored from the app's styles.css (same as tings/privacy) */
+:root{
+  --bg:#ffffff; --bg2:#f5f4f0; --bg3:#e8e7e2;
+  --text:#1a1a1a; --text2:#6b6a65; --text3:#9e9d98;
+  --border:rgba(0,0,0,0.11); --border2:rgba(0,0,0,0.2);
+  --radius:16px; --radius-sm:10px;
+  --teal:#0F6E56; --teal-bg:#E1F5EE; --teal-text:#085041;
+  --red:#A32D2D; --red-bg:#FCEBEB; --red-text:#791F1F;
+  --shadow:0 1px 2px rgba(0,0,0,0.04), 0 6px 24px rgba(0,0,0,0.06);
+  --maxw:840px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#1c1c1e; --bg2:#2c2c2e; --bg3:#3a3a3c;
+    --text:#f2f2f7; --text2:#aeaeb2; --text3:#6e6e73;
+    --border:rgba(255,255,255,0.09); --border2:rgba(255,255,255,0.18);
+    --teal:#5DCAA5; --teal-bg:#085041; --teal-text:#9FE1CB;
+    --red:#F09595; --red-bg:#791F1F; --red-text:#F7C1C1;
+    --shadow:0 1px 2px rgba(0,0,0,0.3), 0 10px 30px rgba(0,0,0,0.4);
+  }
+}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg2);color:var(--text);
+  font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+a{color:var(--teal);text-decoration:none;}a:hover{text-decoration:underline;}
+
+.topbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;
+  background:color-mix(in srgb,var(--bg2) 88%,transparent);
+  backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid var(--border);padding:12px 20px;}
+.topbar .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;color:var(--text);text-decoration:none;}
+.topbar .brand:hover{text-decoration:none;}
+.topbar .brand img{width:28px;height:28px;}
+.topbar .brand small{font-weight:500;color:var(--text2);font-size:13px;}
+
+main{max-width:var(--maxw);margin:0 auto;padding:28px 20px 80px;}
+h1{font-size:30px;margin:10px 0 6px;letter-spacing:-0.02em;}
+p.lede{color:var(--text2);margin:0 0 8px;font-size:17px;}
+.updated{color:var(--text3);font-size:13.5px;margin:0 0 22px;}
+
+section.card{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:22px 24px;margin:0 0 18px;}
+section.card h2{font-size:19px;margin:0 0 12px;letter-spacing:-0.01em;}
+section.card p{margin:8px 0;}
+section.card h3{font-size:16px;margin:18px 0 4px;}
+section.card ul,section.card ol{margin:8px 0;padding-left:22px;}
+section.card li{margin:8px 0;}
+.steps{counter-reset:step;margin:0;padding:0;list-style:none;}
+.steps li{counter-increment:step;position:relative;padding-left:44px;margin:14px 0;}
+.steps li::before{content:counter(step);position:absolute;left:0;top:0;width:30px;height:30px;
+  border-radius:50%;background:var(--teal-bg);color:var(--teal-text);font-weight:700;
+  display:flex;align-items:center;justify-content:center;font-size:15px;}
+.steps b{display:block;}
+.steps small{color:var(--text2);}
+.highlight{background:var(--teal-bg);color:var(--teal-text);border:1px solid color-mix(in srgb,var(--teal) 25%,transparent);
+  border-radius:var(--radius-sm);padding:14px 18px;margin:14px 0;}
+.deleted-kept{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+@media (max-width:560px){.deleted-kept{grid-template-columns:1fr;}}
+.deleted-kept>div{border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px 16px;}
+.deleted-kept h3{margin:0 0 6px;font-size:15.5px;}
+.deleted-kept .del h3{color:var(--red-text);}
+.deleted-kept .keep h3{color:var(--teal-text);}
+.deleted-kept ul{margin:0;padding-left:20px;font-size:14.5px;}
+code{background:var(--bg3);border-radius:6px;padding:1px 6px;font-size:13.5px;}
+footer{max-width:var(--maxw);margin:0 auto;padding:0 20px 48px;color:var(--text3);font-size:13.5px;}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="../">
+    <img src="../favicon.svg" alt="" />
+    Tings&nbsp;<small>· by Arete Foundry</small>
+  </a>
+</header>
+
+<main>
+  <h1>Tings support</h1>
+  <p class="lede">Help with Tings on iPhone, iPad, Apple Watch, Android and the web.</p>
+  <p class="updated">Last updated: December 28, 2026</p>
+
+  <section class="card">
+    <h2>Contact us</h2>
+    <p>Email <a href="mailto:foundryarete@gmail.com">foundryarete@gmail.com</a>, use <b>About → send feedback</b> in the app, or fill in the <a href="https://forms.gle/KNnXKCH55VfzCNeo8" target="_blank" rel="noopener">feedback form</a>. Tell us your phone model, what you did, and what happened.</p>
+  </section>
+
+  <section class="card">
+    <h2>Common questions</h2>
+    <h3>Reminders do not appear</h3>
+    <p>In Tings, open <b>Settings → reminders</b> and check that phone reminders are on. Then open your phone's settings for Tings and allow notifications. A Focus or Do Not Disturb mode can also silence them.</p>
+    <h3>My phone calendar is missing</h3>
+    <p>Tings needs calendar access. On iPhone, open the <b>Settings</b> app, choose Tings, and allow full access to calendars. On Android, allow the Calendar permission for Tings. Tings only reads your calendars; it never changes them.</p>
+    <h3>The plan uses the wrong place</h3>
+    <p>Check your saved places in <b>Settings</b>, and allow location access if you want Tings to notice where you are. You can use Tings without location access.</p>
+    <h3>The widget or Apple Watch is out of date</h3>
+    <p>Open Tings on your iPhone once. It sends a fresh agenda to your widgets and Watch.</p>
+    <h3>The assistant does not answer</h3>
+    <p>The assistant needs one 36.3&nbsp;MB download before first use. Start it in <b>Settings</b>; Wi-Fi is best. After that it works offline.</p>
+    <h3>Moving to a new phone</h3>
+    <p>Tings has no account, so your list does not sync by itself. On the old phone, use <b>Settings → backup</b> to export a file. On the new phone, import that file from the same screen.</p>
+    <h3>Deleting my data</h3>
+    <p>See <a href="../delete-data/">delete your Tings data</a>.</p>
+  </section>
+
+  <section class="card">
+    <h2>Privacy</h2>
+    <p>Your planner stays on your device. Read the <a href="../privacy/">Tings privacy policy</a>.</p>
+  </section>
+</main>
+
+<footer>
+  Tings · Arete Foundry · <a href="../privacy/">Privacy policy</a>
+</footer>
+
+</body>
+</html>
