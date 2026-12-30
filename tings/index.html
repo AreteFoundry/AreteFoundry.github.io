@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="Tings user guide — every feature of the local-first habit, task and week-agenda planner: guided tours, an ask-anything assistant, weather-aware planning, places, shared display, reminders and more." />
+<meta name="description" content="Tings user guide — every feature of the local-first habit, task and week-agenda planner: guided tours, an ask-anything assistant, weather-aware planning, places, shared calendar, reminders and more." />
 <title>Tings · Help &amp; Documentation</title>
 <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
@@ -307,7 +307,7 @@ tbody tr:last-child td{border-bottom:0;}
   <a href="#prayer" class="sub">Prayer times</a>
 
   <div class="group-label">Share &amp; notifications</div>
-  <a href="#shared-display">Shared display — fridge &amp; tablet</a>
+  <a href="#shared-display">Shared calendar &amp; two devices</a>
   <a href="#share-item">Share an item</a>
   <a href="#reminders">Reminders</a>
 
@@ -462,7 +462,7 @@ tbody tr:last-child td{border-bottom:0;}
     <div class="row"><div class="term">Calendar &amp; planning</div><div class="desc"><p>Search, filters, calendar signals, day plans, catch-up logs, and plan-by.</p></div></div>
     <div class="row"><div class="term">Places &amp; weather</div><div class="desc"><p>Places, presence, travel, busy time, weather profiles, sunrise, and prayers.</p></div></div>
     <div class="row"><div class="term">Make Tings yours</div><div class="desc"><p>Home layout, card details, defaults, appearance, reminders, and packing.</p></div></div>
-    <div class="row"><div class="term">Data &amp; sharing</div><div class="desc"><p>Backups, calendar import, shared displays, privacy, cleanup, and reset.</p></div></div>
+    <div class="row"><div class="term">Data &amp; sharing</div><div class="desc"><p>Backups, calendar import, shared calendar, two devices, privacy, cleanup, and reset.</p></div></div>
   </div>
   <div class="callout note"><i class="ti ti-info-square-rounded"></i><div><p>While the advanced coach is open it adds <strong>temporary demo Tings</strong> so every chapter has something to point at — your own habits and settings come back exactly as they were when you close it. Chapters that need full mode walk you through the reveal first.</p></div></div>
   <div class="shot" data-shot="coach-advanced"><i class="ti ti-photo"></i><span class="shot-label">Screenshot: the advanced coach chapter menu</span><img src="docs-img/coach-advanced.png?v=3" alt="The advanced coach menu with seven pick-any-chapter options" onload="this.parentElement.classList.add('loaded')" onerror="this.remove()"></div>
@@ -1167,7 +1167,7 @@ tbody tr:last-child td{border-bottom:0;}
   <h3>Links &amp; calls</h3>
   <p>Up to four phone / WhatsApp / FaceTime / app / link entries with a starred primary — see <a href="#links-apps">Links &amp; apps</a>.</p>
   <h3>Shared display</h3>
-  <p>A three-way control per item: <strong>mark done</strong> (default), <strong>view only</strong>, or <strong>hidden</strong> — "keep it out of every future shared-display snapshot". See <a href="#shared-display">Shared display</a>.</p>
+  <p>A three-way control per item, used when you show your own plans on the shared calendar: <strong>mark done</strong> (default), <strong>view only</strong>, or <strong>hidden</strong>. See <a href="#shared-display">Shared calendar</a>.</p>
   <h3>Habit actions</h3>
   <div class="defs">
     <div class="row"><div class="term">Pinned</div><div class="desc"><p>"Stay above auto order." A simple toggle.</p></div></div>
@@ -1382,47 +1382,41 @@ tbody tr:last-child td{border-bottom:0;}
   <div class="callout tip"><i class="ti ti-bulb"></i><div><p>No faith required — the same solar anchors (sunrise, sunset, dawn) work for secular routines like "walk at sunrise."</p></div></div>
 </section>
 
-<!-- ======================= SHARED DISPLAY ======================= -->
+<!-- ======================= FAMILY & TWO DEVICES ======================= -->
 <section id="shared-display">
-  <h2><i class="ti ti-devices-2"></i> Shared display — fridge &amp; tablet</h2>
-  <p>Publish a limited, read-mostly view of <strong>today and tomorrow</strong> to a fridge screen or tablet — a family "what's happening" board that updates itself. Settings → <strong>shared display</strong> → <em>create display feed</em>.</p>
+  <h2><i class="ti ti-users"></i> Shared calendar &amp; display</h2>
+  <p>One calendar for everyone, on your phones and on a screen at home. Each person keeps their own Tings; shared items show up in the plan of whoever they concern. A child can have Tings on their own tablet, or just a name on it. It suits families, couples and roommates. Start in Settings → <strong>shared calendar</strong> → <em>start a shared calendar</em>.</p>
 
-  <h3>Pairing (QR-only, secure)</h3>
+  <h3>Add people and screens</h3>
   <ol class="steps">
-    <li><p>On the display device, open <code>lanbeee.github.io/tings/agenda-display.html</code>. It shows a QR and an 8-digit code.</p></li>
-    <li><p>On your phone: settings → shared display → <strong>scan display QR</strong>, and scan <em>from inside Tings</em> — not with the phone's Camera app (a link opened by the Camera app is refused, on purpose).</p></li>
-    <li><p>Type the 8-digit code from the display and approve. Pairing requests are single-use and expire in 30 seconds; five wrong codes destroy the request.</p></li>
+    <li><p>On the other phone: Settings → shared calendar → <strong>join one</strong>. On an old Android tablet or photo frame: open the small Tings Display app (coming to Google Play). On any other device: Settings → shared calendar → <strong>use this device as the shared display</strong>.</p></li>
+    <li><p>On your phone: Settings → shared calendar → <strong>add a phone or screen</strong>, and scan the code <em>from inside Tings</em>.</p></li>
+    <li><p>Type the 8-digit number shown on the other device. A code lasts two minutes; five wrong numbers cancel it.</p></li>
   </ol>
-  <p>That's it — the display polls for fresh, <strong>end-to-end encrypted</strong> snapshots. Authorization expires after your chosen <strong>display reauthorization</strong> period (30 or 7 days); the display then shows a fresh QR to scan again. There is no silent refresh and no fallback link.</p>
 
-  <h3>Three display modes</h3>
-  <p><strong>Sync style for the next display</strong> picks what a newly scanned screen becomes — you can pair at most two screens: one full-app display and one glance display.</p>
-  <div class="defs">
-    <div class="row"><div class="term">Shared items only</div><div class="desc"><p>The classic board: a read-mostly <strong>today + tomorrow</strong> agenda of the items you publish, with mark-done where allowed.</p></div></div>
-    <div class="row"><div class="term">Personal clone</div><div class="desc"><p>A full working copy — every task and habit, logs, and planner settings. Add, edit, complete, or remove items on either device. It also <strong>publishes the today/tomorrow agenda so a paired glance display keeps refreshing even when your phone is off</strong>.</p></div></div>
-    <div class="row"><div class="term">Glance display</div><div class="desc"><p>A glanceable agenda you can read across the room and mark done. It doesn't run the full app, so it stays fast on older screens — and it shows weather too.</p></div></div>
-  </div>
-
-  <h3>What you control</h3>
-  <div class="defs">
-    <div class="row"><div class="term">Feed title</div><div class="desc"><p>The header the display shows (default "Shared display").</p></div></div>
-    <div class="row"><div class="term">Publish scope</div><div class="desc"><p><em>Next activities</em> (1–50 rows) or <em>hours ahead</em> (1–48h) — never beyond tomorrow, 50 rows max.</p></div></div>
-    <div class="row"><div class="term">Publish now / pause</div><div class="desc"><p>Push a fresh snapshot, or pause publishing (marking done is disabled while paused).</p></div></div>
-    <div class="row"><div class="term">Revoke</div><div class="desc"><p>Kills the feed and every enrolled display; offline displays erase their cached copy when they reconnect.</p></div></div>
-    <div class="row"><div class="term">Per item</div><div class="desc"><p>Each Ting's actions page decides its display behaviour: <strong>mark done</strong> (default), <strong>view only</strong>, or <strong>hidden</strong>.</p></div></div>
-  </div>
-  <div class="shot" data-shot="shared-display"><i class="ti ti-photo"></i><span class="shot-label">Screenshot: the shared display settings</span><img src="docs-img/shared-display.png?v=3" alt="Shared display settings with create display feed and pairing instructions" onload="this.parentElement.classList.add('loaded')" onerror="this.remove()"></div>
-
-  <h3>On the display</h3>
+  <h3>How it behaves</h3>
   <ul>
-    <li><strong>Day sections for today and tomorrow</strong> — items with place and start time, busy blocks, travel rows, and open-time rows; the current item is highlighted.</li>
-    <li><strong>Mark done</strong> — completable items show a tap target. Tapping marks it done instantly with an <em>undo</em> toast; the completion syncs back to your phone after the undo window and becomes a real log. Breakable habits credit partial minutes.</li>
-    <li><strong>Night clock</strong> — swipe left (or "hide agenda") for a full-screen clock; three taps bring the agenda back.</li>
-    <li><strong>⋯ display settings</strong> — full screen, light/dark/system theme (dark default), text size (70–200%), and "screen fit" squash (85–100%) for stretched frames. Everything persists per display.</li>
-    <li><strong>Honest banners</strong> — "paused", "plan is more than a day old", "reauthorization required", or "revoked" states are never hidden from the screen.</li>
+    <li><strong>Jobs and events.</strong> A job has someone who does it and is ticked off; an event just happens. A job can be set to come before something else: dinner prep before dinner.</li>
+    <li><strong>Order between people.</strong> Under <em>more</em>, <strong>waits for</strong> puts your item after someone else's, or <strong>right after</strong> it. Theirs is planned early enough for yours to fit, and yours moves when theirs does. You can pick shared items, and what others show of their own plans. When theirs is done, yours says <em>ready</em>.</li>
+    <li><strong>Who does it.</strong> One person, people taking turns, <strong>anyone</strong> (on everyone's list until somebody does it), or <strong>whoever is free</strong> (the shared display gives it to the grown-up with the most time).</li>
+    <li><strong>When things run late.</strong> Give an event a <em>start by</em> time and the screen moves it, for that day, until what comes before it is done and everyone is free.</li>
+    <li><strong>Once, when everyone is free.</strong> Give an event a range of days and the screen finds the first time that suits everyone.</li>
+    <li><strong>One car.</strong> Say what an item needs, such as the car, and the screen warns when two people need it at once.</li>
+    <li><strong>Tick anywhere.</strong> Done on a phone or on the screen means done everywhere.</li>
+    <li><strong>The screen keeps going on its own.</strong> It holds the whole shared calendar and plans each day by itself, for weeks, with every phone off. It also says when nobody is free to be with a child.</li>
+    <li><strong>Just you?</strong> A screen with only you on it works like a second Tings: your day, planned, with <em>done</em> and <em>not today</em>. Settings and new items stay on the phone.</li>
+    <li><strong>Your own plans stay private</strong> unless you turn on <em>show my own plans to everyone on it</em>. The screen then plans your own day too while your phone is off. Everyone's phone does say when they are busy, but not with what.</li>
   </ul>
 
-  <div class="callout danger"><i class="ti ti-shield-lock"></i><div><p>Private by construction: every snapshot and completion is <strong>encrypted on your phone</strong> (the key never leaves your devices) and the relay stores only ciphertext. Pairing is QR + code, and authorization always expires. See <a href="#privacy">Privacy</a>.</p></div></div>
+  <h2 id="two-devices"><i class="ti ti-devices-2"></i> Use on two devices</h2>
+  <p>Keep the same Tings on your phone and a tablet, or on two phones: items, history, planned times, places and busy times. Change anything on either one, even offline. Look and feel stays separate on each device.</p>
+  <ol class="steps">
+    <li><p>On the second device: Settings → <strong>use on two devices</strong> → <em>this is the second device</em>. It shows a code and a number.</p></li>
+    <li><p>On your main device: Settings → use on two devices → <strong>link another device</strong>. Scan the code, then type the number.</p></li>
+  </ol>
+  <p>The devices stay linked while you keep using them. If your main device is lost, open the second one and choose <strong>use on its own</strong>.</p>
+
+  <div class="callout danger"><i class="ti ti-shield-lock"></i><div><p>Everything is <strong>encrypted on your devices</strong> before it leaves them. The relay cannot read it. See <a href="#privacy">Privacy</a>.</p></div></div>
 </section>
 
 <!-- ======================== SHARE ITEM ======================== -->
@@ -1579,7 +1573,7 @@ tbody tr:last-child td{border-bottom:0;}
 
   <h3 id="settings-more-group">More</h3>
   <ul>
-    <li><strong>Shared display</strong> — see <a href="#shared-display">Shared display</a>.</li>
+    <li><strong>Shared calendar</strong> and <strong>use on two devices</strong> — see <a href="#shared-display">Shared calendar</a> and <a href="#two-devices">Use on two devices</a>.</li>
     <li><strong>Prayer times</strong> — Islamic names toggle, calculation method, Asr school. See <a href="#prayer">Prayer times</a>.</li>
     <li><strong>Local assistant</strong> — the "use Qwen on this computer" toggle and model-server settings. See <a href="#assistant-setup">Model server &amp; privacy</a>.</li>
     <li><strong>Advanced</strong> — <strong>smarter packing</strong> — "Takes longer, but packs tight days better and protects items with fewer open slots. Off = fast graph packing, usually under a second." Off by default. See <a href="#planner">How the planner works</a>.</li>
@@ -1691,7 +1685,7 @@ tbody tr:last-child td{border-bottom:0;}
 
   <div class="defs">
     <div class="row"><div class="term">No account</div><div class="desc"><p>Nothing to sign up for. Nothing identifies you.</p></div></div>
-    <div class="row"><div class="term">Shared display</div><div class="desc"><p>Opt-in. Snapshots are encrypted on your phone and relayed as ciphertext by Cloudflare — the key never leaves your devices. Revoke any time.</p></div></div>
+    <div class="row"><div class="term">Shared calendar &amp; two devices</div><div class="desc"><p>Opt-in. Encrypted on your devices and passed along by Cloudflare, which cannot read it. Unlink any time.</p></div></div>
     <div class="row"><div class="term">Share item</div><div class="desc"><p>Opt-in. Encrypted on your phone; the key rides in the invitation link. The relay stores only ciphertext and hashed credentials.</p></div></div>
     <div class="row"><div class="term">Weather</div><div class="desc"><p>City or place coordinates only, sent to Open-Meteo (forecast) and CAMS (air quality) to fetch forecasts. No habits, no names, no account.</p></div></div>
     <div class="row"><div class="term">Map lookups &amp; travel</div><div class="desc"><p>Address search (Photon/Nominatim), travel estimates (OSRM), and map tiles (OpenStreetMap) carry only coordinate pairs — never habit names or your data.</p></div></div>
@@ -1738,7 +1732,7 @@ tbody tr:last-child td{border-bottom:0;}
   <h3>Run before it gets hot</h3>
   <p>Attach a weather profile with "prefer lower temperature" and a hard wind max — the run slides to the coolest, calmest stretch of the day, or defers to the clearer day.</p>
   <h3>The kitchen board</h3>
-  <p>Pair an old tablet as a <a href="#shared-display">shared display</a>: today and tomorrow on the fridge, family members marking chores done as they go.</p>
+  <p>Turn an old tablet into the <a href="#shared-display">shared display</a>: the whole week on the fridge, with everyone ticking off jobs as they go.</p>
   <h3>Call home, hands-free</h3>
   <p>Give "call mom" a phone link and star it — double-tapping the card logs the habit and starts the call.</p>
 </section>
@@ -1766,10 +1760,10 @@ tbody tr:last-child td{border-bottom:0;}
   <p>Teal sun: conditions match your profile. Amber rain cloud: caution — a rule prefers elsewhere, or a bound blocks this slot. Red shield: it placed anyway despite a hard bound (it's pinned, critical, or directly linked). Gray cloud: no forecast. Tap the chip for the reason. Missing weather data never blocks planning.</p>
   <h3>Do reminders nag me about habits?</h3>
   <p>No — reminders cover dated tasks and fixed appointments only. Rhythm habits communicate through status colors and the missed pill instead. See <a href="#reminders">Reminders</a>.</p>
-  <h3>Is the shared display / shared item private?</h3>
-  <p>Yes. Both are opt-in and end-to-end encrypted: content is encrypted on your phone, and the relay only ever stores ciphertext and hashed credentials. The display pairs by QR + 8-digit code, re-authorizes on a schedule you choose, and can be revoked instantly. A shared item's key lives in the invitation link, and the recipient's progress never syncs back to you. See <a href="#shared-display">Shared display</a> and <a href="#share-item">Share an item</a>.</p>
+  <h3>Are the shared calendar and shared items private?</h3>
+  <p>Yes. Both are opt-in and end-to-end encrypted: content is encrypted on your phone, and the relay only ever stores ciphertext and hashed credentials. Phones and screens are added by scanning a code and typing a number, and can be removed at any time. A shared item's key lives in the invitation link, and the recipient's progress never syncs back to you. See <a href="#shared-display">Shared calendar</a> and <a href="#share-item">Share an item</a>.</p>
   <h3>Can I sync between devices?</h3>
-  <p>Not automatically — Tings has no accounts. Use export/import to move a snapshot between devices. (The shared display and share item are one-way views/invitations, not sync.)</p>
+  <p>Yes, between two devices, without an account. See <a href="#two-devices">Use on two devices</a>. Export and import still work for a one-time move.</p>
   <h3>How do I start completely fresh?</h3>
   <p>Settings → start over resets <em>settings only</em>. To wipe habits too, clear site data (after exporting a backup).</p>
   <h3>My prayer-anchored window says "add a location"</h3>
