@@ -90,15 +90,15 @@ footer{max-width:var(--maxw);margin:0 auto;padding:0 20px 48px;color:var(--text3
 <main>
   <div class="hero">
     <h1>Privacy Policy</h1>
-    <p class="lede">Tings is a local-first habit, task and week-agenda planner. Your plan lives on your device — there is no Tings account and no hidden backend for your list.</p>
+    <p class="lede">Tings is a local-first habit, task and week-agenda planner. Your plan lives on your device. There is no Tings account, and your list leaves the device only if you turn on sharing, encrypted.</p>
   </div>
-  <p class="updated">Last updated: December 30, 2026 · Applies to Tings for iPhone and iPad, Tings for Android, and the Tings web app</p>
+  <p class="updated">Last updated: December 31, 2026 · Applies to Tings for iPhone and iPad, Tings for Android, and the Tings web app</p>
 
   <div class="summary">
     <strong>Short version</strong>
     <ul>
-      <li><strong>No account.</strong> Your habits, tasks, notes, logs, places and settings are stored only on your device.</li>
-      <li><strong>No analytics, no ads, no trackers, no crash reporting.</strong> Tings does not profile you and does not sell data — there is no data to sell.</li>
+      <li><strong>No account.</strong> Your habits, tasks, notes, logs, places and settings are stored on your device. Only if you turn on sharing does an encrypted copy go to our relay.</li>
+      <li><strong>No analytics, no ads, no trackers, no crash reporting.</strong> Tings does not profile you and does not sell data — we hold nothing readable to sell.</li>
       <li>A few optional features contact an outside service for one stated job (weather, address search, driving estimates, map pictures, and one assistant download). Each request contains only what that job needs — never your habit list.</li>
       <li>Using Tings on two devices, a shared calendar and sharing an item are opt-in and <strong>end-to-end encrypted</strong> on your device before anything leaves it. Until you turn one on, Tings makes no request to the sharing relay.</li>
       <li>The assistant runs on your device after a download <strong>you</strong> start. You can point it at your own model server instead. There is no Tings cloud model.</li>
@@ -121,14 +121,14 @@ footer{max-width:var(--maxw);margin:0 auto;padding:0 20px 48px;color:var(--text3
 
   <section class="card" id="on-device">
     <h2>1 · Data stored on your device</h2>
-    <p>Tings is a set of files; the app you open is the program. Your list is saved in the app's own storage on your device. It is not uploaded to a Tings inbox, and the person who put the app online cannot see your habits, notes, addresses, or logs.</p>
-    <p><small><strong>About the phone apps (App Store and Google Play):</strong> everything on this page applies to them. Your list lives only in the app's storage on the phone; your phone's own device backup (for example iCloud Backup) may include it, under your Apple or Google settings. Reminders, alarms, calendar and location access are opt-in. Two devices and the shared calendar are off until you link something. Sharing one item by link is not in the store versions. The camera is used only while you scan a linking code; pictures are never saved or sent.</small></p>
+    <p>Tings is a set of files; the app you open is the program. Your list is saved in the app's own storage on your device. It leaves your device only if you turn on one of the sharing features in <a href="#sharing">section 3</a>, and then encrypted. The person who put the app online cannot see your habits, notes, addresses, or logs.</p>
+    <p><small><strong>About the phone apps (App Store and Google Play):</strong> everything on this page applies to them. Your list lives in the app's storage on the phone; your phone's own device backup (for example iCloud Backup) may include it, under your Apple or Google settings. Reminders, alarms, calendar and location access are opt-in. Two devices and the shared calendar are off until you link something. Sharing one item by link is not in the store versions. The camera is used only while you scan a linking code; pictures are never saved or sent.</small></p>
     <ul>
       <li><strong>No account.</strong> There is no sign-up, sign-in, or user profile.</li>
       <li><strong>Location is not kept as history.</strong> Your location is used on your device to match you to a saved place. Raw coordinates are not saved with your list; the optional background refresh keeps the latest location fix on the device for at most ten minutes so reminders can follow you to a saved place.</li>
-      <li><strong>Phone calendars (optional, iPhone and Android apps).</strong> If you allow calendar access, the app reads events from the calendars already on your device to plan around busy times. Calendar events are used on the device and are never uploaded, Tings writes nothing back to them, and the app keeps no calendar copy beyond the plan itself.</li>
+      <li><strong>Phone calendars (optional, iPhone and Android apps).</strong> If you allow calendar access, the app reads events from the calendars already on your device to plan around busy times. Tings writes nothing back to them. It keeps the events of the next two weeks, and past ones as history, with your plan. They leave the device only if you turn on sharing, and always encrypted: a second device gets them with the rest of your Tings; a shared calendar tells the others only when you are busy, unless you choose to show a calendar or a single event by name.</li>
       <li><strong>Backups are files you make.</strong> Settings → backup exports a file you keep yourself. Tings has no cloud backup of its own.</li>
-      <li>Deleting the app's data or uninstalling the app removes the list unless you exported a backup first.</li>
+      <li>Deleting the app's data or uninstalling the app removes the list from that device unless you exported a backup first. If you use sharing, <a href="#deletion">turn it off first</a>.</li>
     </ul>
   </section>
 
@@ -176,10 +176,12 @@ footer{max-width:var(--maxw);margin:0 auto;padding:0 20px 48px;color:var(--text3
 
   <section class="card" id="sharing">
     <h2>3 · Two devices, shared calendar and sharing (opt-in, end-to-end encrypted)</h2>
-    <p><strong>Use on two devices</strong> keeps an encrypted copy of your whole Tings on a relay the developer runs on Cloudflare, so your second device can match it.</p>
-    <p>A <strong>shared calendar</strong> keeps its encrypted items there: their name, day, time, place, note, who they concern and whether they are done, plus the names of the people on it and your home city's rough location for the screen's weather. It also keeps the times you are busy, without saying why. Your own plans are included only if you turn on "show my own plans", and then only as names, times and places. Everyone you add to it, and every display linked to it, can read these.</p>
+    <p><strong>Use on two devices</strong> keeps an encrypted copy of your whole Tings on a relay the developer runs on Cloudflare, so your second device can match it. This includes events from your phone calendar, if you use that.</p>
+    <p>A <strong>shared calendar</strong> keeps its encrypted items there: their name, day, time, place, note, who they concern and whether they are done, plus the names of the people on it and your home city's rough location for the screen's weather. It also keeps the times you are busy, including events from your phone calendar, without saying why. If you choose to show a phone calendar or a single event, the names and times of those events are kept there too, and everyone on the shared calendar and every display linked to it can read them. Links, notes and places of those events are left out. You can turn this off at any time, and leaving the shared calendar turns it off. Your own plans are included only if you turn on "show my own plans", and then only as names, times and places. Everyone you add to it, and every display linked to it, can read these.</p>
     <p>If you turn that on and the calendar has a display, the screen also gets your own list, so it can plan your day while your phone is off: your items, when you last did them, your planning settings and the map position of your saved places. Notes, links and street addresses are left out, and items you hide from shared screens arrive without their name. This list goes only to that calendar's displays, not to other people's phones, and is deleted when you turn it off.</p>
-    <p>The keys are made on your devices and handed over when you scan the code on the other device. They are never on the relay in a readable form. The relay can see that encrypted records exist, their sizes, when they changed and the internet address of the device asking. It cannot read names, notes, places or what is done.</p>
+    <p>The keys are made on your devices and handed over when you scan the code on the other device. They are never on the relay in a readable form. The relay can see that encrypted records exist, their sizes, when they changed and the internet address of the device asking. It cannot read names, notes, places or what is done. Neither can we.</p>
+    <p><strong>While the app is closed,</strong> the phone app can use the relay too, if you turned on a shared calendar or two devices. For example, something you tick on your Watch or in a widget is passed on, encrypted, together with your updated plan.</p>
+    <p><strong>How long it is kept:</strong> until you turn sharing off, as described in <a href="#deletion">section 9</a>. If you delete the app without doing that, the encrypted copy stays until no linked device has used it for a year, and is then deleted by itself.</p>
     <p>A shared display that shows weather sends that rough location (about 1 km) to Open-Meteo. When it plans your day for you, it also asks Open-Meteo for the forecast at the places your weather-guided items need, as your phone does.</p>
     <p><strong>Share item</strong> (web app only) encrypts one item on your device (AES-GCM) and stores that encrypted copy on the same relay. The key lives in the invitation link itself, not on the server. The other person's progress stays separate from yours, and you can revoke it from the item at any time.</p>
     <p><small>Pairing credentials are random identifiers generated on your device.</small></p>
@@ -200,8 +202,8 @@ footer{max-width:var(--maxw);margin:0 auto;padding:0 20px 48px;color:var(--text3
       <li><strong>In the background on iPhone:</strong> only if you allow Always location, iOS tells Tings when you have moved a significant distance or arrived at or left a saved place, so your agenda, reminders, widgets and Watch stay current.</li>
       <li><strong>In the background on Android:</strong> the optional refresh runs about every 30 minutes, only when reminders and refresh are enabled, and makes at most one coarse location check per run.</li>
       <li><strong>The latest fix</strong> is kept on the device and never used after ten minutes.</li>
-      <li><strong>Mark done on arrival (optional, per item):</strong> if you turn it on, reaching a saved place can log that item as done. The log stays on your device like any other.</li>
-      <li><strong>While the app is closed:</strong> refresh may fetch weather from Open-Meteo, with only the coordinates listed in section 2. It contacts nothing else.</li>
+      <li><strong>Mark done on arrival (optional, per item):</strong> if you turn it on, reaching a saved place can log that item as done. The log is kept like any other.</li>
+      <li><strong>While the app is closed:</strong> refresh may fetch weather from Open-Meteo, with only the coordinates listed in section 2. If you turned on a shared calendar or two devices, it may also send and fetch encrypted changes through the relay (section 3). It contacts nothing else.</li>
     </ul>
   </section>
 
@@ -218,12 +220,13 @@ footer{max-width:var(--maxw);margin:0 auto;padding:0 20px 48px;color:var(--text3
     <ul>
       <li>No accounts, sign-ups, or user profiles.</li>
       <li>No analytics, telemetry, or usage statistics.</li>
-      <li>No advertising or ad networks, and no data sale or data brokerage — there is no central copy of your data to sell.</li>
+      <li>No advertising or ad networks, and no data sale or data brokerage — we hold no readable copy of your data to sell.</li>
       <li>No crash reporting or automatic error uploads.</li>
-      <li>No location history, and no background contact with any Tings server (there is no Tings server for your data).</li>
-      <li>No cookies for tracking; storage is limited to keeping your own list and settings on your device.</li>
+      <li>No location history.</li>
+      <li>No contact with our relay, open or closed, unless you turn on sharing.</li>
+      <li>No cookies for tracking; storage on your device is used only for your own list and settings.</li>
     </ul>
-    <p><small>Tings is not directed at children and does not knowingly collect personal information from children, and the only personal details it can receive are the ones you choose to send as feedback.</small></p>
+    <p><small>Tings is not directed at children and does not knowingly collect personal information from children. Someone without a phone can be added to a shared calendar by name; that name and their plans are encrypted, and we cannot read them. The only personal details we can read are the ones you choose to send as feedback.</small></p>
   </section>
 
   <section class="card" id="feedback">
@@ -235,10 +238,11 @@ footer{max-width:var(--maxw);margin:0 auto;padding:0 20px 48px;color:var(--text3
   <section class="card" id="deletion">
     <h2>9 · Deleting your data</h2>
     <ul>
+      <li><strong>If you use sharing, turn it off first.</strong> For two devices, open Settings → use on two devices on your main device and choose <b>stop using two devices</b>. For a shared calendar, choose <b>leave shared calendar</b> in Settings. If you delete the app without doing this, the encrypted copy stays on the relay until no linked device has used it for a year.</li>
       <li><strong>Your list:</strong> on iPhone, delete the app; on Android, clear the app's storage or uninstall it; on the web, clear the site's data. Use Settings → backup first to keep a copy.</li>
-      <li><strong>Two devices and shared calendar:</strong> unlink the device, or leave the shared calendar, in Settings. When the last phone leaves, its encrypted records are deleted from the relay. A linked pair's encrypted copy is deleted within 30 days of turning two devices off. A removed device gets nothing new; a shared display clears itself when it next connects. <strong>Shared items:</strong> revoke from the item.</li>
+      <li><strong>What the relay deletes:</strong> when the last phone leaves a shared calendar, its encrypted records are deleted at once; until then, the others keep what was shared. A linked pair's encrypted copy is deleted within 30 days of turning two devices off. A removed device gets nothing new; a shared display clears itself when it next connects. <strong>Shared items:</strong> revoke from the item.</li>
       <li><strong>Feedback you sent:</strong> email us and we will delete it.</li>
-      <li><strong>Phone calendars:</strong> revoke calendar access in your device settings. The app kept no calendar copy beyond the plan itself.</li>
+      <li><strong>Phone calendars:</strong> turn off phone calendar sync in Tings to remove upcoming events, and revoke calendar access in your device settings.</li>
       <li><strong>Backups:</strong> backup files are yours — delete them like any local file.</li>
     </ul>
     <p>These steps are also collected on a dedicated page: <a href="../delete-data/">delete your Tings data</a>.</p>

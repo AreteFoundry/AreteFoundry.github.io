@@ -1385,7 +1385,7 @@ tbody tr:last-child td{border-bottom:0;}
 <!-- ======================= FAMILY & TWO DEVICES ======================= -->
 <section id="shared-display">
   <h2><i class="ti ti-users"></i> Shared calendar &amp; display</h2>
-  <p>One calendar for everyone, on your phones and on a screen at home. Each person keeps their own Tings; shared items show up in the plan of whoever they concern. A child can have Tings on their own tablet, or just a name on it. It suits families, couples and roommates. Start in Settings → <strong>shared calendar</strong> → <em>start a shared calendar</em>.</p>
+  <p>One calendar for everyone, on your phones and on a screen at home. Each person keeps their own Tings; shared items show up in the plan of whoever they concern. Someone without a phone can be on it too, with just a name. It suits families, couples and roommates. Start in Settings → <strong>shared calendar</strong> → <em>start a shared calendar</em>.</p>
 
   <h3>Add people and screens</h3>
   <ol class="steps">
@@ -1398,14 +1398,15 @@ tbody tr:last-child td{border-bottom:0;}
   <ul>
     <li><strong>Jobs and events.</strong> A job has someone who does it and is ticked off; an event just happens. A job can be set to come before something else: dinner prep before dinner.</li>
     <li><strong>Order between people.</strong> Under <em>more</em>, <strong>waits for</strong> puts your item after someone else's, or <strong>right after</strong> it. Theirs is planned early enough for yours to fit, and yours moves when theirs does. You can pick shared items, and what others show of their own plans. When theirs is done, yours says <em>ready</em>.</li>
-    <li><strong>Who does it.</strong> One person, people taking turns, <strong>anyone</strong> (on everyone's list until somebody does it), or <strong>whoever is free</strong> (the shared display gives it to the grown-up with the most time).</li>
+    <li><strong>Who does it.</strong> One person, people taking turns, <strong>anyone</strong> (on everyone's list until somebody does it), or <strong>whoever is free</strong> (the shared display gives it to the person with the most time).</li>
     <li><strong>When things run late.</strong> Give an event a <em>start by</em> time and the screen moves it, for that day, until what comes before it is done and everyone is free.</li>
     <li><strong>Once, when everyone is free.</strong> Give an event a range of days and the screen finds the first time that suits everyone.</li>
     <li><strong>One car.</strong> Say what an item needs, such as the car, and the screen warns when two people need it at once.</li>
     <li><strong>Tick anywhere.</strong> Done on a phone or on the screen means done everywhere.</li>
-    <li><strong>The screen keeps going on its own.</strong> It holds the whole shared calendar and plans each day by itself, for weeks, with every phone off. It also says when nobody is free to be with a child.</li>
+    <li><strong>The screen keeps going on its own.</strong> It holds the whole shared calendar and plans each day by itself, for weeks, with every phone off. It also says when nobody is free to be with someone you marked as <em>needs someone with them</em>.</li>
     <li><strong>Just you?</strong> A screen with only you on it works like a second Tings: your day, planned, with <em>done</em> and <em>not today</em>. Settings and new items stay on the phone.</li>
     <li><strong>Your own plans stay private</strong> unless you turn on <em>show my own plans to everyone on it</em>. The screen then plans your own day too while your phone is off. Everyone's phone does say when they are busy, but not with what.</li>
+    <li><strong>Events from your phone calendar</strong> (iPhone and Android apps) count as busy time only. To show names and times, turn on a calendar under Settings → shared calendar → <em>events from my phone calendar</em>. Open a single event to choose <em>only busy</em> or <em>name and time</em> for it.</li>
   </ul>
 
   <h2 id="two-devices"><i class="ti ti-devices-2"></i> Use on two devices</h2>
@@ -1678,14 +1679,14 @@ tbody tr:last-child td{border-bottom:0;}
 <!-- =========================== PRIVACY =========================== -->
 <section id="privacy">
   <h2><i class="ti ti-shield-check"></i> Privacy &amp; data</h2>
-  <p>Tings is open source, with no account. Your list lives in this browser's local storage, and the site owner cannot see it. About → <em>privacy</em> shows the same summary inside the app.</p>
+  <p>Tings is open source, with no account. Your list lives on your device, and leaves it only if you turn on sharing, encrypted. We cannot see it. About → <em>privacy</em> shows the same summary inside the app.</p>
 
   <h3>The cloud-up mark ☁️↑</h3>
   <p>A few features contact a service for a stated job — and each of their controls carries a small teal <strong>cloud-up mark</strong>. Tap it for a one-line note about exactly what leaves the device. Nothing sends data without you turning the feature on.</p>
 
   <div class="defs">
     <div class="row"><div class="term">No account</div><div class="desc"><p>Nothing to sign up for. Nothing identifies you.</p></div></div>
-    <div class="row"><div class="term">Shared calendar &amp; two devices</div><div class="desc"><p>Opt-in. Encrypted on your devices and passed along by Cloudflare, which cannot read it. Unlink any time.</p></div></div>
+    <div class="row"><div class="term">Shared calendar &amp; two devices</div><div class="desc"><p>Opt-in. Encrypted on your devices and passed along by Cloudflare, which cannot read it. Unlink any time, and before you delete the app.</p></div></div>
     <div class="row"><div class="term">Share item</div><div class="desc"><p>Opt-in. Encrypted on your phone; the key rides in the invitation link. The relay stores only ciphertext and hashed credentials.</p></div></div>
     <div class="row"><div class="term">Weather</div><div class="desc"><p>City or place coordinates only, sent to Open-Meteo (forecast) and CAMS (air quality) to fetch forecasts. No habits, no names, no account.</p></div></div>
     <div class="row"><div class="term">Map lookups &amp; travel</div><div class="desc"><p>Address search (Photon/Nominatim), travel estimates (OSRM), and map tiles (OpenStreetMap) carry only coordinate pairs — never habit names or your data.</p></div></div>
@@ -1745,9 +1746,9 @@ tbody tr:last-child td{border-bottom:0;}
   <h3>I want strict streaks — can Tings do that?</h3>
   <p>Yes. Give a habit <strong>flexibility 0</strong> and, if you like, a fixed allowed window — it then behaves like a firm tracker: miss it and it's behind. Keep flexibility for anything you want to be forgiving. Every habit is tuned independently.</p>
   <h3>Where is my data stored?</h3>
-  <p>In this browser/device's local storage. Clearing site data wipes it — <a href="#backup">export a backup</a> first. The only things that ever leave the device are the opt-in, cloud-marked features listed under <a href="#privacy">Privacy &amp; data</a>, all encrypted.</p>
+  <p>In this browser/device's local storage. Clearing site data wipes it — <a href="#backup">export a backup</a> first. The only things that ever leave the device are the opt-in, cloud-marked features listed under <a href="#privacy">Privacy &amp; data</a>, and shared items are always encrypted.</p>
   <h3>I lost my habits — can I get them back?</h3>
-  <p>Only from a backup file. Without one there's no recovery (there's no server copy).</p>
+  <p>From a backup file, or from your other device if you <a href="#two-devices">use Tings on two</a>. Without either there's no recovery.</p>
   <h3>Why isn't my habit on today's list?</h3>
   <p>Check: is it snoozed? Hidden by a filter? Not actually due today (look in <em>coming up</em> in the overview)? Outside its allowed days/window? Lower priority than the day can fit? Has a same-day schedule link whose partner isn't eligible today? Blocked by a hard weather bound (look for the shield chip)?</p>
   <h3>Why does the agenda look empty / sparse?</h3>

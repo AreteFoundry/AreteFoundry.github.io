@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="How to delete your Tings data. Tings by Arete Foundry stores your planner only on your device — deleting the app's data or uninstalling deletes everything. No account, no server-side copy." />
+<meta name="description" content="How to delete your Tings data. Tings by Arete Foundry keeps your planner on your device. If you use sharing, turn it off first, then delete the app. No account." />
 <title>Delete your Tings data · Arete Foundry</title>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
 <style>
@@ -60,7 +60,7 @@ section.card li{margin:8px 0;}
 .steps li::before{content:counter(step);position:absolute;left:0;top:0;width:30px;height:30px;
   border-radius:50%;background:var(--teal-bg);color:var(--teal-text);font-weight:700;
   display:flex;align-items:center;justify-content:center;font-size:15px;}
-.steps b{display:block;}
+.steps li>b{display:block;}
 .steps small{color:var(--text2);}
 .highlight{background:var(--teal-bg);color:var(--teal-text);border:1px solid color-mix(in srgb,var(--teal) 25%,transparent);
   border-radius:var(--radius-sm);padding:14px 18px;margin:14px 0;}
@@ -86,8 +86,8 @@ footer{max-width:var(--maxw);margin:0 auto;padding:0 20px 48px;color:var(--text3
 
 <main>
   <h1>Delete your Tings data</h1>
-  <p class="lede">Tings is a local-first planner: your habits, tasks, logs, notes, places and settings live only on your device. There is no Tings account and no server-side copy of your data.</p>
-  <p class="updated">Last updated: December 28, 2026 · Applies to the Tings app by Arete Foundry</p>
+  <p class="lede">Tings is a local-first planner: your habits, tasks, logs, notes, places and settings live on your device. There is no Tings account. Only if you turned on sharing (two devices or a shared calendar) is there also an encrypted copy on our relay, which we cannot read.</p>
+  <p class="updated">Last updated: December 31, 2026 · Applies to the Tings app by Arete Foundry</p>
 
   <section class="card">
     <h2>How to delete your data</h2>
@@ -95,6 +95,10 @@ footer{max-width:var(--maxw);margin:0 auto;padding:0 20px 48px;color:var(--text3
       <li>
         <b>(Optional) Export a backup first</b>
         <small>In Tings, open <b>Settings → backup</b> to export a copy you can keep or re-import later. Skip this if you want everything gone.</small>
+      </li>
+      <li>
+        <b>If you use sharing, turn it off</b>
+        <small>Do this before you delete the app. <b>Two devices:</b> on your main device, open <b>Settings → use on two devices</b> and choose <b>stop using two devices</b>. <b>Shared calendar:</b> open <b>Settings → shared calendar</b> and choose <b>leave shared calendar</b>. Never linked anything? Skip this step.</small>
       </li>
       <li>
         <b>Delete the app's data on your device</b>
@@ -105,14 +109,24 @@ footer{max-width:var(--maxw);margin:0 auto;padding:0 20px 48px;color:var(--text3
         <small>Uninstalling Tings removes the app together with its data on that device. A device backup you made earlier, such as iCloud Backup, may still hold a copy; manage it in your phone's backup settings.</small>
       </li>
     </ol>
-    <div class="highlight"><strong>That's the whole process.</strong> Because your planner is stored only on your device, clearing the app's data or uninstalling deletes it — no request, waiting period, or account cancellation needed.</div>
+    <div class="highlight"><strong>That's the whole process.</strong> No request or account cancellation is needed. If you used two devices, repeat steps 3 and 4 on the second one.</div>
+  </section>
+
+  <section class="card">
+    <h2>The encrypted copy on our relay</h2>
+    <p>This exists only if you turned on sharing.</p>
+    <ul>
+      <li><b>Two devices:</b> deleted within 30 days after you choose <b>stop using two devices</b>.</li>
+      <li><b>Shared calendar:</b> deleted at once when the last phone leaves. If others are still on it, they keep what was shared with them.</li>
+      <li><b>If you already deleted the app without turning sharing off:</b> the encrypted copy is deleted by itself once no linked device has used it for a year. If somebody else is on the shared calendar, they can remove you from it in Settings. We cannot look up your copy for you, because nothing readable on it says whose it is.</li>
+    </ul>
   </section>
 
   <section class="card">
     <h2>What is deleted, and what is kept</h2>
     <div class="deleted-kept">
       <div class="del">
-        <h3>Deleted — all of it</h3>
+        <h3>Deleted from your device</h3>
         <ul>
           <li>Habits, tasks, schedules and plans</li>
           <li>Completion logs and history</li>
@@ -126,18 +140,18 @@ footer{max-width:var(--maxw);margin:0 auto;padding:0 20px 48px;color:var(--text3
         <h3>Kept by us — none of your planner</h3>
         <ul>
           <li>No account data — there are no Tings accounts</li>
-          <li>No server-side copy — Arete Foundry does not operate a server that stores your planner</li>
+          <li>No readable copy — if you used sharing, the encrypted copy is deleted as described above</li>
           <li>No analytics, crash reports, or tracking data</li>
           <li>The one exception is feedback you chose to send — ask us and we will delete it</li>
         </ul>
       </div>
     </div>
-    <p style="margin-top:14px"><small>Three small notes: backups you exported yourself are ordinary files on your device — delete them like any file. If you used the optional encrypted sharing in the web app, revoke it from the item in Settings; the encrypted relay copies are unreadable to us and age out of the relay. Calendar access (iPhone and Android, optional) lives in your device settings — revoke it there; the app kept no calendar copy beyond the plan itself. Some features (weather, address search, driving estimates) send a one-time request to an outside service when you use them; those requests are not retained by Tings.</small></p>
+    <p style="margin-top:14px"><small>Some small notes: backups you exported yourself are ordinary files on your device — delete them like any file. If you shared a single item by link in the web app, revoke it from that item before you clear the site's data. Calendar access (iPhone and Android, optional) lives in your device settings — revoke it there. Events Tings had read are deleted with the app. Some features (weather, address search, driving estimates) send a one-time request to an outside service when you use them; those requests are not retained by Tings.</small></p>
   </section>
 
   <section class="card">
     <h2>Request deletion or ask a question</h2>
-    <p>You do not need to ask us to delete your data — the steps above remove everything instantly. If you would still like to send a deletion request or ask about your data, use the <a href="https://forms.gle/KNnXKCH55VfzCNeo8" target="_blank" rel="noopener">feedback form</a> (also reachable from <b>About → send feedback</b> inside the app), or email <a href="mailto:foundryarete@gmail.com">foundryarete@gmail.com</a>. If you sent feedback, we will delete your response when you ask.</p>
+    <p>You do not need to ask us to delete your data — the steps above do it. If you would still like to send a deletion request or ask about your data, use the <a href="https://forms.gle/KNnXKCH55VfzCNeo8" target="_blank" rel="noopener">feedback form</a> (also reachable from <b>About → send feedback</b> inside the app), or email <a href="mailto:foundryarete@gmail.com">foundryarete@gmail.com</a>. If you sent feedback, we will delete your response when you ask.</p>
     <p>See also the full <a href="../privacy/">Tings privacy policy</a> and <a href="../support/">Tings support</a>.</p>
   </section>
 </main>
